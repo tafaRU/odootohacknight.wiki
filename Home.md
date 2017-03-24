@@ -11,3 +11,5 @@ Versioni https://www.odoo.com/page/editions:
 * Community
 * Online SaaS 
 * Enterprise (a partire dalla 9, [1 ottobre 2015](https://www.odoo.com/blog/odoo-news-5/post/odoo-9-more-than-ever-odoo-has-it-all-315)), accesso github solo ai partner
+
+[[https://github.com/tafaRU/odootohacknight/blob/master/img/odoo_release_history.png|alt=Odoo Release History]]
