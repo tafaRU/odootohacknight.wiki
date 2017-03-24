@@ -1,3 +1,4 @@
+[Installazione Odoo da sorgenti](https://github.com/tafaRU/odootohacknight/wiki/Installazione-Odoo-da-sorgenti)
 # Introduzione
 
 [Odoo](https://www.odoo.com/) è un all-in-one software per la gestione aziendale ed allo stesso tempo un avanzato framework di sviluppo.
