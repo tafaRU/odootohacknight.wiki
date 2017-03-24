@@ -1,6 +1,6 @@
 # Introduzione
 
-[Odoo](https://www.odoo.com/) è un all-in-one software per la gestione aziendale ed allo stesso tempo un avanzato framework di sviluppo. Mostreremo le sue principali funzionalità e vedremo come contribuire ad [OCA](https://odoo-community.org/).
+[Odoo](https://www.odoo.com/) è un all-in-one software per la gestione aziendale ed allo stesso tempo un avanzato framework di sviluppo.
 Esso include un set di moduli integrati che permette alle aziende di partire con le aree principali (Vendita, Acquisti, Magazzino e Contabilità di base) e successivamente integrare nuove funzionalità.  
 
 Oltre [10000 moduli](https://apps.odoo.com/apps/modules/browse) disponibili su Odoo Apps.  
