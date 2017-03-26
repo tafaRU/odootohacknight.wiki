@@ -10,6 +10,6 @@
     * [[Python libraries|Installazione-Odoo-da-sorgenti#python-libraries]]
   * [[Operazioni finali|Installazione-Odoo-da-sorgenti#operazioni-finali]]
 * [[Configurazione Odoo|Configurazione-Odoo]]
-  * [[Configurazione Odoo|Configurazione-Odoo#opzioni-disponibili]]
-  * [[Configurazione Odoo|Configurazione-Odoo#file-di-configurazione]]
+  * [[Opzioni disponibili|Configurazione-Odoo#opzioni-disponibili]]
+  * [[File di configurazione|Configurazione-Odoo#file-di-configurazione]]
 
