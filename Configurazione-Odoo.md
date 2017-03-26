@@ -1,12 +1,13 @@
 # Opzioni disponibili
 Per vedere tutte le opzioni disponibili si può utilizzare il seguente comando:
 ```
-$ ./odoo-bin --help
+$ odoo/odoo-bin -h
 ```
 
 # File di configurazione
-Utilizziamo l'opzione `--save` per salvare la configurazione:
+Salviamo la configurazione in un file:
 
 ```
-$ ./odoo-bin --save --stop-after-init
+$ mkdir etc
+$ odoo/odoo-bin -s -c etc/odoo.cfg --stop-after-init
 ```
