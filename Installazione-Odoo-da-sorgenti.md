@@ -1,3 +1,7 @@
+# Obiettivo
+Creare un ambiente di sviluppo per Odoo 10.0.  
+Il modo migliore per farlo è partire dai suoi sorgenti disponibili su [GitHub](https://github.com/odoo/odoo]).  
+
 # Requisiti
 
 * sistema Debian/Ubuntu (Python 2.7) con accesso root
