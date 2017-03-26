@@ -3,7 +3,7 @@ Per vedere tutte le opzioni disponibili si può utilizzare il seguente comando:
 ```
 $ odoo/odoo-bin -h
 ```
-In ambito di sviluppo moduli Odoo tra le opzioni da linea di comando più utilizzate abbiamo:
+In ambito di sviluppo moduli Odoo tra le opzioni da linea di comando più utilizzate troviamo:
 * `-i`: installa uno o più moduli;
 * `-u`: aggiorna uno o più moduli;
 * `-u all`: aggiorna tutti i moduli;
