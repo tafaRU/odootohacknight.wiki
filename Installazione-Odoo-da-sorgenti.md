@@ -27,7 +27,7 @@ Creiamo un role con lo stesso nome del nostro utente:
 ```
 $ sudo -u postgres createuser --createdb $(whoami)
 ```
-Così facendo la connessione avviene tramite Unix domain sockets ed è senza password.
+Così facendo la connessione avverrà tramite Unix domain sockets e sarà senza password.
 
 Inoltre se vogliamo poter eseguire il comando `psql` con il nostro utente:
 ```
@@ -36,8 +36,9 @@ $ createdb $(whoami)
 
 ## wkhtmltopdf
 La versione consigliata è la 0.12.1 che si può scaricare da [qui](https://wkhtmltopdf.org/downloads.html).  
-**Nota per Ubuntu**: per versioni >= 14.04 usare [wkhtmltox-0.12.1_linux-trusty-amd64.deb](http://download.gna.org/wkhtmltopdf/0.12/0.12.1/wkhtmltox-0.12.1_linux-trusty-amd64.deb)  
-Scaricarlo con wget e installarlo con sudo dpkg -i
+**Nota per Ubuntu**: per versioni >= 14.04 usare [wkhtmltox-0.12.1_linux-trusty-amd64.deb](http://download.gna.org/wkhtmltopdf/0.12/0.12.1/wkhtmltox-0.12.1_linux-trusty-amd64.deb).  
+**Nota per Debian**: per Jessie si possono usare http://nightly.odoo.com/extra.  
+Scaricare il deb con `wget` e installarlo con `sudo dpkg -i`.
 
 ## C libraries
 ```
