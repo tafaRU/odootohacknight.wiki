@@ -67,3 +67,5 @@ $ ./odoo-bin -d odoo-test --addons-path=addons --db-filter=odoo-test$
 ```
 
 Facciamo puntare il browser a http://localhost:8069 e autentichiamoci con admin/admin.
+
+[[https://github.com/tafaRU/odootohacknight/blob/master/img/odoo10c_home_page.png|alt=Odoo Home Page]]
