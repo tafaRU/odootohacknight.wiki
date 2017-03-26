@@ -12,4 +12,9 @@
 * [[Configurazione Odoo|Configurazione-Odoo]]
   * [[Opzioni disponibili|Configurazione-Odoo#opzioni-disponibili]]
   * [[File di configurazione|Configurazione-Odoo#file-di-configurazione]]
+  * [[Opzioni principali|Configurazione-Odoo#opzioni-principali]]
+    * [[Master password|Configurazione-Odoo#master-password]]
+    * [[Addons path|Configurazione-Odoo#addons-path]]
+    * [[Db filter|Configurazione-Odoo#db-filter]]
+    * [[Data dir|Configurazione-Odoo#data-dir]]
 
