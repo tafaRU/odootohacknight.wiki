@@ -20,12 +20,19 @@ Il modo migliore per farlo è partire dai suoi sorgenti disponibili su [GitHub](
 
 ## PostgreSQL
 `sudo apt-get install postgresql`
+
 ### Configurazione
+Odoo usa il modulo Python `psycopg2` per accedere a PostgreSQL database.  
+Creiamo un role con lo stesso nome del nostro utente: 
 ```
 $ sudo -u postgres createuser --createdb $(whoami)
+```
+Così facendo la connessione avviene tramite Unix domain sockets ed è senza password.
+
+Inoltre se vogliamo poter eseguire il comando `psql` con il nostro utente:
+```
 $ createdb $(whoami)
 ```
-_L'ultimo comando ha lo solo scopo di poter eseguire il comando_ `psql` _con il vostro utente._
 
 ## wkhtmltopdf
 La versione consigliata è la 0.12.1 che si può scaricare da [qui](https://wkhtmltopdf.org/downloads.html).  
