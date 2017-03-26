@@ -3,6 +3,13 @@ Per vedere tutte le opzioni disponibili si può utilizzare il seguente comando:
 ```
 $ odoo/odoo-bin -h
 ```
+In ambito di sviluppo moduli Odoo citiamo tra le opzioni da linea di comando più utilizzate:
+* `-i`: installa uno o più moduli;
+* `-u`: aggiorna uno o più moduli;
+* `-u all`: aggiorna tutti i moduli;
+* `-d DB_NAME`: specifica il nome del database.
+
+Per una guida più esaustiva si può far riferimento a https://www.odoo.com/documentation/10.0/reference/cmdline.html
 
 # File di configurazione
 Salviamo la configurazione in un file:
@@ -11,3 +18,13 @@ Salviamo la configurazione in un file:
 $ mkdir etc
 $ odoo/odoo-bin -s -c etc/odoo.cfg --stop-after-init
 ```
+
+# Opzioni principali
+## Master password
+Di default la master password è admin, per cambiarla occorre modificare l'opzione `admin_passwd`.
+## Addons path
+Per aggiungere moduli all'istanza si deve modificare l'opzione `addons_path` specificando una lista di path in cui si trovano i moduli (separati da virgola).
+## Db filter
+Per filtrare i database su cui lavorare si può utilizzare l'opzione `--db-filter` che accetta anche le espressioni regolari.
+## Data dir
+L'opzione `data_dir` indica dove sono salvati gli allegati e i dati delle sessioni.
