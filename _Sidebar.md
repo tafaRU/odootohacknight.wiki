@@ -19,3 +19,5 @@
     * [[Data dir|Configurare-Odoo#data-dir]]
 * [[Aggiungere moduli extra|Aggiungere-moduli-extra]]
   * [[Developer tools|Aggiungere-moduli-extra#developer-tools]]
+  * [[Configurare l'addons path|Aggiungere-moduli-extra#configurare-laddons-path]]
+  * [[Aggiornare la apps list|Aggiungere-moduli-extra#aggiornare-la-apps-list]]
