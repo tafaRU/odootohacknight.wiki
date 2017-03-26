@@ -75,6 +75,7 @@ $ createdb odoo-test
 $ ./odoo-bin -d odoo-test --addons-path=addons --db-filter=odoo-test$
 ```
 
-Facciamo puntare il browser a http://localhost:8069 e autentichiamoci con admin/admin.
+Odoo include un HTTP server, basato su http://werkzeug.pocoo.org, e di default è in ascolto sulla porta 8069.  
+Pertanto arrivati a questo punto sarà sufficiente far puntare il browser a http://localhost:8069 e autenticarsi con admin/admin.
 
 [[https://github.com/tafaRU/odootohacknight/blob/master/img/odoo10c_home_page.png|alt=Odoo Home Page]]
