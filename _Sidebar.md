@@ -17,5 +17,5 @@
     * [[Addons path|Configurare-Odoo#addons-path]]
     * [[Db filter|Configurare-Odoo#db-filter]]
     * [[Data dir|Configurare-Odoo#data-dir]]
-* [[Installazione moduli extra|Installazione-moduli-extra]]
-  * [[Developer tools|Installazione-moduli-extra#developer-tools]]
+* [[Aggiungere moduli extra|Aggiungere-moduli-extra]]
+  * [[Developer tools|Aggiungere-moduli-extra#developer-tools]]
