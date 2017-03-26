@@ -9,7 +9,7 @@ Il modo migliore per farlo è partire dai suoi sorgenti disponibili su [GitHub](
 * git installato e configurato
 * account su https://github.com (meglio se con chiave SSH pubblica caricata)
 
-# Installazione dipendenze
+# Dipendenze
 ## Less CSS via nodejs
 
 ```
