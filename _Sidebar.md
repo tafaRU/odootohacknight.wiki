@@ -9,5 +9,7 @@
     * [[C libraries|Installazione-Odoo-da-sorgenti#c-libraries]]
     * [[Python libraries|Installazione-Odoo-da-sorgenti#python-libraries]]
   * [[Operazioni finali|Installazione-Odoo-da-sorgenti#operazioni-finali]]
-
+* [[Configurazione Odoo|Configurazione-Odoo]]
+  * [[Configurazione Odoo|Configurazione-Odoo#opzioni-disponibili]]
+  * [[Configurazione Odoo|Configurazione-Odoo#file-di-configurazione]]
 
