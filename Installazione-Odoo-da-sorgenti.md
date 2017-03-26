@@ -7,7 +7,7 @@ Il modo migliore per farlo è partire dai suoi sorgenti disponibili su [GitHub](
 * sistema Debian/Ubuntu (Python 2.7) con accesso root
 * `sudo apt-get install python-virtualenv`
 * git installato e configurato
-* account su https://github.com/ (meglio se con chiave SSH pubblica caricata)
+* account su https://github.com (meglio se con chiave SSH pubblica caricata)
 
 # Installazione dipendenze
 ## Less CSS via nodejs
