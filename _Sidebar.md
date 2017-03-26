@@ -1,5 +1,6 @@
 * [[Home]]
 * [[Installazione Odoo da sorgenti|Installazione-Odoo-da-sorgenti]]
+  * [[Obiettivo|Installazione-Odoo-da-sorgenti#obiettivo]]
   * [[Requisiti|Installazione-Odoo-da-sorgenti#requisiti]]
   * [[Installazione dipendenze|Installazione-Odoo-da-sorgenti#installazione-dipendenze]]
     * [[Less CSS via nodejs|Installazione-Odoo-da-sorgenti#less-css-via-nodejs]]
