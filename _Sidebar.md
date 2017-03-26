@@ -1,4 +1,4 @@
-* [[Introduzione]]
+* [[Home]]
 * [[Installazione-Odoo-da-sorgenti]]
   * [[Requisiti|Installazione-Odoo-da-sorgenti#requisiti]]
   * [[Installazione dipendenze|Installazione-Odoo-da-sorgenti#installazione-dipendenze]]
