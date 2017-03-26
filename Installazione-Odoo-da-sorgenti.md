@@ -68,7 +68,7 @@ Installiamo le dipendenze Python nel virtualenv:
 
 # Operazioni finali
 
-Creiamo e avviamo la nostra prima istanza Odoo:
+Creiamo e avviamo la nostra prima istanza Odoo (con dati demo):
 
 ```
 $ createdb odoo-test
