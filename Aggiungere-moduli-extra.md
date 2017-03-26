@@ -15,3 +15,18 @@ Il loro corrispondente menu compare dopo aver abilitato uno dei due developer mo
 
 Il menu **Technical** consente di ispezionare e modificare tutte le configurazioni di Odoo.
 
+# Configurare l'addons path
+Supponiamo ad esempio di voler aggiungere alla nostra installazione il modulo https://github.com/OCA/partner-contact/tree/10.0/partner_contact_gender.  
+Otteniamo il suo codice con:
+```
+$ cd ~/odoo-dev
+$ git clone https://github.com/OCA/partner-contact.git -b 10.0
+```
+Aggiungiamo il path della nuova cartella al parametro `addons_path` presente nel file `etc/odoo.cfg`.
+
+# Aggiornare la apps list
+Per rendere disponibili i nuovi moduli occorre procedere come segue:
+1. attivare il developer mode
+2. cliccare sul menu **Update Apps List**
+3. togliere il filtro Apps
+4. cercare il modulo partner_contact_gender ed installarlo
