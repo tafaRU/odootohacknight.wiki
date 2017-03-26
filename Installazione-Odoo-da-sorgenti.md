@@ -53,7 +53,6 @@ Cloniamo il codice base di Odoo:
 $ mkdir ~/odoo-dev
 $ cd ~/odoo-dev
 $ git clone -b 10.0 --single-branch https://github.com/odoo/odoo.git
-$ cd odoo
 ```
 
 Creiamo un odoo-10 virtualenv e attiviamolo:
@@ -65,7 +64,7 @@ $ source ~/odoo-10.0/bin/activate
 
 Installiamo le dipendenze Python nel virtualenv:
 
-`$ pip install -r requirements.txt`
+`$ pip install -r odoo/requirements.txt`
 
 # Operazioni finali
 
@@ -73,7 +72,7 @@ Creiamo e avviamo la nostra prima istanza Odoo:
 
 ```
 $ createdb odoo-test
-$ ./odoo-bin -d odoo-test --addons-path=addons --db-filter=odoo-test$
+$ odoo/odoo-bin -d odoo-test --addons-path=odoo/addons --db-filter=odoo-test$
 ```
 
 Odoo include un HTTP server, basato su http://werkzeug.pocoo.org, e di default è in ascolto sulla porta 8069.  
