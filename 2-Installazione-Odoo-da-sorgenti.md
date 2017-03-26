@@ -8,15 +8,19 @@
 # Installazione dipendenze
 ## Less CSS via nodejs
 
-* `$ sudo apt-get install npm # Install NodeJs and its package manager`  
-* `$ sudo ln -s /usr/bin/nodejs /usr/bin/node # call node runs nodejs`  
-* `$ sudo npm install -g less less-plugin-clean-css #Install less compilers`
+```
+* $ sudo apt-get install npm # Install NodeJs and its package manager
+* $ sudo ln -s /usr/bin/nodejs /usr/bin/node # call node runs nodejs  
+* $ sudo npm install -g less less-plugin-clean-css #Install less compilers
+```
 
 ## PostgreSQL
 `sudo apt-get install postgresql`
 ### Configurazione
-`$ sudo -u postgres createuser --createdb $(whoami)`  
-`$ createdb $(whoami)`
+```
+$ sudo -u postgres createuser --createdb $(whoami)
+$ createdb $(whoami)
+```
 
 ## wkhtmltopdf
 La versione consigliata è la 0.12.1 che si può scaricare da [qui](https://wkhtmltopdf.org/downloads.html).  
@@ -24,20 +28,25 @@ La versione consigliata è la 0.12.1 che si può scaricare da [qui](https://wkht
 Scaricarlo con wget e installarlo con sudo dpkg -i
 
 ## C libraries
-`sudo apt-get install gcc python2.7-dev libxml2-dev libxslt1-dev libevent-dev libsasl2-dev libldap2-dev libpq-dev libpng12-dev libjpeg-dev`
+```
+sudo apt-get install gcc python2.7-dev libxml2-dev libxslt1-dev libevent-dev libsasl2-dev libldap2-dev libpq-dev libpng12-dev libjpeg-dev
+```
 
 ## Python libraries
-Cloniamo il code base di Odoo:
+Cloniamo il codice base di Odoo:
 
-`$ mkdir ~/odoo-dev`  
-`$ cd ~/odoo-dev`  
-`$ git clone -b 10.0 --single-branch https://github.com/odoo/odoo.git`  
-`$ cd odoo`
+```
+$ mkdir ~/odoo-dev
+$ cd ~/odoo-dev
+$ git clone -b 10.0 --single-branch https://github.com/odoo/odoo.git
+```
 
 Creiamo un odoo-10 virtualenv e attiviamolo:
 
-`$ virtualenv ~/odoo-10.0`
-`$ source ~/odoo-10.0/bin/activate`
+```
+$ virtualenv ~/odoo-10.0
+$ source ~/odoo-10.0/bin/activate
+```
 
 Installiamo le dipendenze Python nel virtualenv:
 
@@ -47,7 +56,9 @@ Installiamo le dipendenze Python nel virtualenv:
 
 Creiamo e avviamo la nostra prima istanza Odoo:
 
-`$ createdb odoo-test`  
-`$ python odoo.py -d odoo-test --addons-path=addons --db-filter=odoo-test$`
+```
+$ createdb odoo-test
+$ odoo/odoo-bin -d odoo-test --addons-path=odoo/addons --db-filter=odoo-test$
+```
 
 Facciamo puntare il browser a http://localhost:8069 e autentichiamoci con admin/admin.
