@@ -32,6 +32,7 @@ La tabella **Available addons** mostra la lista dei moduli disponibili per la ve
 * Proponendo modifiche mediante Pull Request (PR) sui repository GitHub di OCA (https://odoo-community.org/page/code)
 * Facendo review alle PR aperte (https://odoo-community.org/page/review)
 
+Per ulteriori info si può fare riferimento anche a https://www.slideshare.net/AlexComba/oca-da-oggi-contribuisco-anchio
 ## Linee guida
 * [OCA Guidelines](https://github.com/OCA/maintainer-tools/blob/master/CONTRIBUTING.md)
 * [module template](https://github.com/OCA/maintainer-tools/tree/master/template/module)
