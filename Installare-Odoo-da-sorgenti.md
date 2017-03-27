@@ -35,7 +35,7 @@ $ createdb $(whoami)
 ```
 
 ## wkhtmltopdf
-Odoo usa [wkhtmltopd](https://wkhtmltopdf.org) per la generazione di report in formato pdf.  
+Odoo usa [wkhtmltopdf](https://wkhtmltopdf.org) per la generazione di report in formato pdf.  
 La versione consigliata è la 0.12.1 che si può scaricare da [qui](https://wkhtmltopdf.org/downloads.html).  
 **Nota per Ubuntu**: per versioni >= 14.04 usare [wkhtmltox-0.12.1_linux-trusty-amd64.deb](http://download.gna.org/wkhtmltopdf/0.12/0.12.1/wkhtmltox-0.12.1_linux-trusty-amd64.deb).  
 **Nota per Debian**: per Jessie si possono usare http://nightly.odoo.com/extra.  
