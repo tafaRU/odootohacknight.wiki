@@ -26,3 +26,12 @@ Per ogni branch:
 lista di moduli + .gitignore + .travis.yml + README.md
 ```
 La tabella **Available addons** mostra la lista dei moduli disponibili per la versione selezionata.
+
+# Come contribuire
+
+* Proponendo modifiche mediante Pull Request (PR) sui repository GitHub di OCA (https://odoo-community.org/page/code)
+* Facendo review alle PR aperte (https://odoo-community.org/page/review)
+
+## Linee guida
+* [OCA Guidelines](https://github.com/OCA/maintainer-tools/blob/master/CONTRIBUTING.md)
+* [module template](https://github.com/OCA/maintainer-tools/tree/master/template/module)
