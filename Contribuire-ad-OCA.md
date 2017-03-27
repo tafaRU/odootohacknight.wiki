@@ -35,3 +35,13 @@ La tabella **Available addons** mostra la lista dei moduli disponibili per la ve
 ## Linee guida
 * [OCA Guidelines](https://github.com/OCA/maintainer-tools/blob/master/CONTRIBUTING.md)
 * [module template](https://github.com/OCA/maintainer-tools/tree/master/template/module)
+
+# Canali di comunicazione
+* IRC (freenode.net)
+  * #oca
+* Mailing lists
+  * https://odoo-community.org/groups
+    * https://odoo-community.org/groups/contributors-15
+* Twitter
+  * @OdooCommunity
+  * @OCA_Bot
