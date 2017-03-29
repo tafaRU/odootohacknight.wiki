@@ -24,6 +24,11 @@ $ git clone https://github.com/OCA/partner-contact.git -b 10.0
 ```
 Aggiungiamo il path della nuova cartella al parametro `addons_path` presente nel file `etc/odoo.cfg`.
 
+Dopo aver riavviato il server verifichiamo nel log che il nuovo path sia stato aggiunto correttamente:
+```
+2017-03-29 19:37:44,262 31370 INFO ? odoo: addons paths:
+```
+
 # Aggiornare la apps list
 Per rendere disponibili i nuovi moduli occorre procedere come segue:
 1. attivare il developer mode
