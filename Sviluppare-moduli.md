@@ -10,8 +10,8 @@ Odoo ha una struttua di tipo **MVC** dove:
 
 Uno dei principali punti di forza di Odoo è il meccanismo di **ereditarietà** la quale può essere applicata a tutti e tre i livelli: data models, business logic e user interface.
 
-Cartella `odoo` contiene il codice base ed in particolare l'implementazione dell'ORM.
-Cartella `odoo/addons` contiene i moduli fondamentali: product, account, sale, ...
+La cartella `odoo` contiene il codice base ed in particolare l'implementazione dell'ORM.  
+La cartella `odoo/addons` contiene i moduli fondamentali: product, account, sale, ...
 
 # Struttura di un modulo
 
