@@ -24,6 +24,13 @@ $ odoo/odoo-bin -s -c etc/odoo.cfg --stop-after-init
 Di default la master password è admin, per cambiarla occorre modificare l'opzione `admin_passwd`.
 ## Addons path
 Per aggiungere moduli all'istanza si deve modificare l'opzione `addons_path` specificando una lista di path in cui si trovano i moduli (separati da virgola).
+
+L'addons path è visibile nel log del server:
+```
+2017-03-29 19:37:44,262 31370 INFO ? odoo: addons paths:
+['/home/tafaru/.local/share/Odoo/addons/10.0', 
+u'/home/tafaru/odoo-dev/odoo/odoo/addons', u'/home/tafaru/odoo-dev/odoo/addons']
+```
 ## Db filter
 Per filtrare i database su cui lavorare si può utilizzare l'opzione `dbfilter` che accetta anche le espressioni regolari.
 ## Data dir
