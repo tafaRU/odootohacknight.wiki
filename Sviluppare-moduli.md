@@ -2,7 +2,7 @@ Sviluppare in Odoo equivale quasi sempre a creare un nuovo modulo.
 > Everything in Odoo thus starts and ends with modules.
 
 # Struttura di Odoo
-Odoo ha una struttua di tipo **MVC** dove:
+Odoo si base su una struttura di tipo **MVC** dove:
 
 * **Model** layer: in cui descrivere la struttura dei dati
 * **View** layer: in cui descrivere le viste
