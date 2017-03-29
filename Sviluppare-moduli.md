@@ -30,7 +30,7 @@ A partire dalla versione 8.0 al posto di `description` si può usare un file `RE
 L'aggiornamento di un modulo e il riavvio del server sono le operazioni più frequenti che ci si trova a dover fare durante lo sviluppo di un modulo. Quando le modifiche coinvolgono solo la business logic all'interno di file Python può essere sufficiente un semplice riavvio.  
 Si noti che quando un modulo viene aggiornato, anche tutte le sue dipendenze vengono aggiornate. Questo è fondamentale per mantenere integro il meccanismo di ereditarietà.
 
-A partire dalla versione 10.0 è disponibile una nuova opzione con cui avviare il server: `--dev=all`.  
+A partire dalla 10.0 è disponibile una nuova opzione con cui avviare il server: `--dev=all`.  
 Essa abilita le seguenti funzionalità:
 
 * reload automatico del codice Python senza necessità di riavvio
