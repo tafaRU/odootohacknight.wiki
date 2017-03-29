@@ -22,4 +22,5 @@ La struttura minimale di un modulo è rappresentata da una cartella contenente:
 
 ## File manifest
 Il manifest file è un dizionario Python in cui solo l'attributo `name` è obbligatorio.  
-Per vedere quali altri attributi sono ammessi fare riferimento a https://www.odoo.com/documentation/10.0/reference/module.html#reference-module-manifest
+Per vedere quali altri attributi sono ammessi fare riferimento a https://www.odoo.com/documentation/10.0/reference/module.html#reference-module-manifest  
+A partire dalla versione 8.0 al posto di `description` si può usare un file `README.rst` o `README.md`.
