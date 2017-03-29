@@ -21,5 +21,5 @@ La struttura minimale di un modulo è rappresentata da una cartella contenente:
 * `__init__.py`: package Python
 
 ## File manifest
-Il manifest file è un dizionario Python in cui solo l'attributo `name` è obbligatorio.
+Il manifest file è un dizionario Python in cui solo l'attributo `name` è obbligatorio.  
 Per vedere quali altri attributi sono ammessi fare riferimento a https://www.odoo.com/documentation/10.0/reference/module.html#reference-module-manifest
