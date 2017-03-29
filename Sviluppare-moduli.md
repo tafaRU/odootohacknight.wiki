@@ -7,7 +7,7 @@ Odoo ha una struttua di tipo **MVC** dove:
 * **View** layer: in cui descrivere le viste;
 * **Controller** layer: in cui aggiungere la business logic.
 
-Uno dei principali punti di forza di Odoo è il meccanismo di ereditarietà. Quest'ultima può essere applicata a tutti e tre i livelli: data models, business logic e user interface.
+Uno dei principali punti di forza di Odoo è il meccanismo di **ereditarietà** la quale può essere applicata a tutti e tre i livelli: data models, business logic e user interface.
 
 Un modulo minimale può essere vista come una cartella contenente:
 
