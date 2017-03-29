@@ -31,3 +31,4 @@
   * [[Configurare l'addons path|Installare-moduli-extra#configurare-laddons-path]]
   * [[Aggiornare la apps list|Installare-moduli-extra#aggiornare-la-apps-list]]
 * [[Sviluppare moduli|Sviluppare-moduli]]
+  * [[Struttura di un modulo|Sviluppare-moduli#struttura-di-un-modulo]]
