@@ -25,6 +25,6 @@ Di default la master password è admin, per cambiarla occorre modificare l'opzio
 ## Addons path
 Per aggiungere moduli all'istanza si deve modificare l'opzione `addons_path` specificando una lista di path in cui si trovano i moduli (separati da virgola).
 ## Db filter
-Per filtrare i database su cui lavorare si può utilizzare l'opzione `--db-filter` che accetta anche le espressioni regolari.
+Per filtrare i database su cui lavorare si può utilizzare l'opzione `dbfilter` che accetta anche le espressioni regolari.
 ## Data dir
 L'opzione `data_dir` indica dove sono salvati gli allegati e i dati delle sessioni.
