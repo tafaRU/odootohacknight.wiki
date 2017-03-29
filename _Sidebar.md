@@ -30,3 +30,4 @@
   * [[Developer tools|Installare-moduli-extra#developer-tools]]
   * [[Configurare l'addons path|Installare-moduli-extra#configurare-laddons-path]]
   * [[Aggiornare la apps list|Installare-moduli-extra#aggiornare-la-apps-list]]
+* [[Sviluppare moduli|Sviluppare-moduli]]
