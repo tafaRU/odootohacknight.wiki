@@ -1,4 +1,4 @@
-Sviluppare in Odoo quasi sempre significa creare un nuovo modulo.
+Sviluppare in Odoo equivale quasi sempre a creare un nuovo modulo.
 > Everything in Odoo thus starts and ends with modules.
  
 Odoo ha una struttua di tipo **MVC** dove:
