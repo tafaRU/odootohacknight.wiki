@@ -35,3 +35,4 @@
   * [[Struttura di un modulo|Sviluppare-moduli#struttura-di-un-modulo]]
     * [[File manifest|Sviluppare-moduli#file-manifest]]
   * [[Aggiornare un modulo|Sviluppare-moduli#aggiornare-un-modulo]]
+  * [[Model layer|Sviluppare-moduli#model-layer]]
