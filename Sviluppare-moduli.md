@@ -41,7 +41,17 @@ Essa abilita le seguenti funzionalità:
 I model descrivono dei business object come product, sale order, o partner(customer, supplier, ...). 
 Si implementano per mezzo di una classe Python derivata da una classe Odoo template. L'ORM a sua volta li traduce in database object e se ne prende cura durante l'installazione e aggiornamento dei moduli.
 
+Da qui in avanti prendiamo come riferimento il modulo [todo_app](https://github.com/tafaRU/odootohacknight/tree/master/sample_code/todo_app)
+
 ```
 from odoo import models, fields
 class TodoTask(models.Model):
 ```
+
+La riga successiva imposta l'attributo `_name`:
+
+```
+    _name = 'todo.task'
+```
+
+che Odoo usa come identificativo per i model.
