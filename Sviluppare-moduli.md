@@ -106,7 +106,7 @@ Significa che il nuovo model può essere usato solo dall'utente `admin` per cui 
 Le regole di sicurezza possono essere definite anche a livello di riga grazie alle record rules.  
 Ad esempio per fare in modo che i task creati da noi non siano visibili ad altri utenti: aggiungiamo a `data` il file 'security/todo_access_rules.xml`.
 
-# Migliorare visibilità
+# Migliorare la visibilità di un modulo
 Per migliorare la visibilità del modulo si possono apportare due semplici modifiche:
 
 * aggiungere un'icona in `static/description`, es: [OCA icon](https://raw.githubusercontent.com/OCA/maintainer-tools/master/template/module/static/description/icon.png)
