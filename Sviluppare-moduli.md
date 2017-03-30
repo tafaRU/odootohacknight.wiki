@@ -71,7 +71,7 @@ Possiamo avere menu item che possono attivare delle action che a loro volta apro
 * vista di tipo **Tree**
 * vista di tipo **Search**
 
-I record definiti nei file XML vengono storati in tabelle del database. Essi devono contenere l'attributo `id` anche chiamato **XML ID** che viene usato per identificare in modo univoco i vari elementi definiti all'interno del modulo, e può anche essere usato a partire da altri moduli.  
+I record definiti nei file XML vengono storati in tabelle del database. Essi devono contenere l'attributo `id` anche chiamato **XML ID** che viene usato per identificare in modo univoco i vari elementi definiti all'interno del modulo, ed è anche usato negli altri moduli per fare riferimento ad essi.
  
 Includiamo i file XML contenuti nella cartella `views` di `todo_app` all'interno dell'attributo `data` contenuto all'interno del file manifest.  
 Procediamo per gradi:
