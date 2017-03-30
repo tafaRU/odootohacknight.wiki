@@ -107,7 +107,7 @@ Le regole di sicurezza possono essere definite anche a livello di riga grazie al
 Ad esempio per fare in modo che i task creati da noi non siano visibili ad altri utenti: aggiungiamo a `data` il file 'security/todo_access_rules.xml`.
 
 # Migliorare la visibilità di un modulo
-Per migliorare la visibilità del modulo si possono apportare due semplici modifiche:
+Per migliorare la visibilità di un modulo si possono apportare due semplici modifiche:
 
 * aggiungere un'icona in `static/description`, es: [OCA icon](https://raw.githubusercontent.com/OCA/maintainer-tools/master/template/module/static/description/icon.png)
 * usare un file `README.rst` al posto di `description`, es: [OCA README](https://raw.githubusercontent.com/OCA/maintainer-tools/master/template/module/README.rst)
