@@ -121,7 +121,10 @@ Avviamo Odoo come segue:
 $ odoo/odoo-bin shell -c etc/odoo.cfg -d odoo-test
 2017-03-30 14:23:58,451 23414 INFO ? odoo: Odoo version 10.0
 2017-03-30 14:23:58,451 23414 INFO ? odoo: Using configuration file at /home/tafaru/odoo-dev/etc/odoo.cfg
-2017-03-30 14:23:58,451 23414 INFO ? odoo: addons paths: ['/home/tafaru/.local/share/Odoo/addons/10.0', u'/home/tafaru/odoo-dev/odoo/odoo/addons', u'/home/tafaru/odoo-dev/odoo/addons', u'/home/tafaru/odoo-dev/custom-addons']
+2017-03-30 14:23:58,451 23414 INFO ? odoo: addons paths: ['/home/tafaru/.local/share/Odoo/addons/10.0',
+u'/home/tafaru/odoo-dev/odoo/odoo/addons',
+u'/home/tafaru/odoo-dev/odoo/addons',
+u'/home/tafaru/odoo-dev/custom-addons']
 2017-03-30 14:23:58,451 23414 INFO ? odoo: database: default@default:default
 2017-03-30 14:23:58,456 23414 INFO ? odoo.service.server: Initiating shutdown
 2017-03-30 14:23:58,457 23414 INFO ? odoo.service.server: Hit CTRL-C again or send a second signal to force the shutdown.
@@ -140,3 +143,5 @@ Type "help", "copyright", "credits" or "license" for more information.
 (Console)
 >>>
 ```
+
+Happy hacking :wink: 
