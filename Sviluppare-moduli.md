@@ -8,14 +8,14 @@ Odoo si base su una struttura di tipo **MVC** dove:
 * **View** layer: in cui descrivere le viste
 * **Controller** layer: in cui aggiungere la business logic
 
-Uno dei principali punti di forza di Odoo è il meccanismo di **ereditarietà** la quale può essere applicata a tutti e tre i livelli: data models, business logic e user interface.
+Uno dei principali punti di forza di Odoo è il meccanismo di **ereditarietà** che può essere applicata a tutti e tre i livelli: data models, business logic e user interface.
 
 La cartella `odoo` contiene il codice base ed in particolare l'implementazione dell'ORM.  
 La cartella `odoo/addons` contiene i moduli fondamentali: product, account, sale, ...
 
 # Struttura di un modulo
 
-La struttura minimale di un modulo è rappresentata da una cartella contenente:
+La struttura minimale di un modulo è rappresentata da una cartella contenente i seguenti file:
 
 * `__manifest__.py`: descrittore del modulo
 * `__init__.py`: package Python
