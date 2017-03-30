@@ -111,3 +111,32 @@ Per migliorare la visibilità di un modulo si possono apportare due semplici mod
 
 * aggiungere un'icona in `static/description`, es: [OCA icon](https://raw.githubusercontent.com/OCA/maintainer-tools/master/template/module/static/description/icon.png)
 * usare un file `README.rst` al posto di `description`, es: [OCA README](https://raw.githubusercontent.com/OCA/maintainer-tools/master/template/module/README.rst)
+
+# Shell command
+Così come Python anche Odoo dispone di una shell in cui poter impartire comandi da linea di comando.  
+Avviamo Odoo come segue:
+
+```
+(odoo-10.0) tafaru at dellxps13 in ~/odoo-dev
+$ odoo/odoo-bin shell -c etc/odoo.cfg -d odoo-test
+2017-03-30 14:23:58,451 23414 INFO ? odoo: Odoo version 10.0
+2017-03-30 14:23:58,451 23414 INFO ? odoo: Using configuration file at /home/tafaru/odoo-dev/etc/odoo.cfg
+2017-03-30 14:23:58,451 23414 INFO ? odoo: addons paths: ['/home/tafaru/.local/share/Odoo/addons/10.0', u'/home/tafaru/odoo-dev/odoo/odoo/addons', u'/home/tafaru/odoo-dev/odoo/addons', u'/home/tafaru/odoo-dev/custom-addons']
+2017-03-30 14:23:58,451 23414 INFO ? odoo: database: default@default:default
+2017-03-30 14:23:58,456 23414 INFO ? odoo.service.server: Initiating shutdown
+2017-03-30 14:23:58,457 23414 INFO ? odoo.service.server: Hit CTRL-C again or send a second signal to force the shutdown.
+2017-03-30 14:23:58,462 23414 INFO odoo-test odoo.modules.loading: loading 1 modules...
+2017-03-30 14:23:58,545 23414 INFO odoo-test odoo.modules.loading: 1 modules loaded in 0.08s, 0 queries
+2017-03-30 14:23:58,551 23414 INFO odoo-test odoo.modules.loading: loading 13 modules...
+2017-03-30 14:23:58,594 23414 INFO odoo-test odoo.modules.loading: 13 modules loaded in 0.04s, 0 queries
+2017-03-30 14:23:58,709 23414 INFO odoo-test odoo.modules.loading: Modules loaded.
+env: <odoo.api.Environment object at 0x7f99335f0490>
+odoo: <module 'odoo' from '/home/tafaru/odoo-dev/odoo/odoo/__init__.pyc'>
+openerp: <module 'odoo' from '/home/tafaru/odoo-dev/odoo/odoo/__init__.pyc'>
+self: res.users(1,)
+Python 2.7.12+ (default, Sep 17 2016, 12:08:02) 
+[GCC 6.2.0 20160914] on linux2
+Type "help", "copyright", "credits" or "license" for more information.
+(Console)
+>>>
+```
