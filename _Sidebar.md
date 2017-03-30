@@ -40,3 +40,4 @@
   * [[Control layer|Sviluppare-moduli#control-layer]]
   * [[Sicurezza|Sviluppare-moduli#sicurezza]]
   * [[Migliorare la visibilità di un modulo|Sviluppare-moduli#migliorare-la-visibilit%C3%A0-di-un-modulo]]
+  * [[Shell Command|Sviluppare-moduli#shell-command]]
