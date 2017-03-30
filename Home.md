@@ -12,4 +12,4 @@ Versioni https://www.odoo.com/page/editions:
 
 [[https://github.com/tafaRU/odootohacknight/blob/master/img/odoo_release_history.png|alt=Odoo Release History]]
 
-Odoo usa un’architettura di tipo client/server in cui la parte client è rappresentata dal web browser che accede al server via RPC. Esso è scritto principalmente in Python 2.7, XML e Javascript.
+Odoo usa un’architettura di tipo client/server in cui il web browser che accede al server via RPC. Esso è scritto principalmente in Python 2.7, XML e Javascript.
