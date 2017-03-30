@@ -54,4 +54,7 @@ La riga successiva imposta l'attributo `_name`:
     _name = 'todo.task'
 ```
 
-che Odoo usa come identificativo per i model.
+che Odoo usa come identificativo per i suoi model.
+
+Dopo aver installato il modulo `todo_app` proviamo a verificare che il nuovo model sia stato effettivamente creato.  
+Per farlo abilitiamo prima i Developer tools, poi accediamo al menu `Technical | Database Structure | Models` ed infine proviamo a cercare per `todo.task`.
