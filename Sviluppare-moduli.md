@@ -39,7 +39,7 @@ Essa abilita le seguenti funzionalità:
 # Model layer
 
 I model descrivono dei business object come product, sale order, o partner(customer, supplier, ...). 
-Si implementano utlizzando una classe Python che eredita da `models.Model`. L'ORM a sua volta li traduce in database object e se ne prende cura durante l'installazione e aggiornamento dei moduli.
+Si implementano utilizzando una classe Python che eredita da `models.Model`. L'ORM a sua volta li traduce in database object e se ne prende cura durante l'installazione e aggiornamento dei moduli.
 
 Da qui in avanti prendiamo come riferimento il modulo [todo_app](https://github.com/tafaRU/odootohacknight/tree/master/sample_code/todo_app)
 
@@ -60,3 +60,21 @@ Dopo aver installato il modulo `todo_app` proviamo a verificare che il nuovo mod
 Per farlo abilitiamo prima i Developer tools, poi accediamo al menu `Technical | Database Structure | Models` ed infine proviamo a cercare per `todo.task`.
 
 [[https://github.com/tafaRU/odootohacknight/blob/master/img/odoo10c_models_structure.png|alt=Odoo Models Structure]]
+
+# View layer
+
+Le viste sono definite attraverso l'uso di file XML, che vengono usati dal web client framework per generare l'HTML.
+
+Possiamo avere menu item che possono attivare delle action che a loro volta aprono delle viste. Odoo dispone di diversi tipi di viste, tra le principali citiamo:
+
+* vista di tipo **Form**
+* vista di tipo **Tree**
+* vista di tipo **Search**
+
+I record definiti nei file XML vengono storati in tabelle del database. Essi devono contenere l'attributo `id` anche chiamato **XML ID** che viene usato per identificare in modo univoco i vari elementi definiti all'interno del modulo, e può anche essere usato a partire da altri moduli.  
+ 
+Includiamo i file XML contenuti nella cartella `views` di `todo_app` all'interno dell'attributo `data` contenuto all'interno del file manifest.  
+Procediamo per gradi:
+
+1. includiamo il file `views/todo_menu.xml`, aggiorniamo il modulo e verifichiamo cos'è successo
+2. includiamo il file `views/todo_view.xml`, aggiorniamo il modulo e verifichiamo cos'è successo
