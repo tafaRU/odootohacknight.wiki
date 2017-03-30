@@ -78,3 +78,16 @@ Procediamo per gradi:
 
 1. includiamo il file `views/todo_menu.xml`, aggiorniamo il modulo e verifichiamo cos'è successo
 2. includiamo il file `views/todo_view.xml`, aggiorniamo il modulo e verifichiamo cos'è successo
+
+Il più importante attributo contenuto nel model `ir.ui.view` è `arch` che contiene la definizione della vista.  
+Nelle viste form  si consiglia di usare gli elementi `<sheet>`, `header` per avere una visualizzazione ottimale.
+
+# Control layer
+
+La business logic viene aggiunta nel codice Python utilizzando i metodi della classe. Per interagire con l'ORM si usano le sue [API](https://www.odoo.com/documentation/10.0/reference/orm.html).
+
+```
+from odoo import api
+```
+
+Poiché i metodi possono essere chiamati tramite XML-RPC è opportuno che non ritornino mai `None` ma `True`.
