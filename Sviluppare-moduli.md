@@ -58,3 +58,5 @@ che Odoo usa come identificativo per i suoi model.
 
 Dopo aver installato il modulo `todo_app` proviamo a verificare che il nuovo model sia stato effettivamente creato.  
 Per farlo abilitiamo prima i Developer tools, poi accediamo al menu `Technical | Database Structure | Models` ed infine proviamo a cercare per `todo.task`.
+
+[[https://github.com/tafaRU/odootohacknight/blob/master/img/odoo10c_models_structure.png|alt=Odoo Models Structure]]
