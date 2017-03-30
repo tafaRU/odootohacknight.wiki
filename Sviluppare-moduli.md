@@ -39,7 +39,7 @@ Essa abilita le seguenti funzionalità:
 # Model layer
 
 I model descrivono dei business object come product, sale order, o partner(customer, supplier, ...). 
-Si implementano con una classe Python che eredita da `models.Model`. L'ORM a sua volta li traduce in database object e se ne prende cura durante l'installazione e aggiornamento dei moduli.
+Si implementano utlizzando una classe Python che eredita da `models.Model`. L'ORM a sua volta li traduce in database object e se ne prende cura durante l'installazione e aggiornamento dei moduli.
 
 Da qui in avanti prendiamo come riferimento il modulo [todo_app](https://github.com/tafaRU/odootohacknight/tree/master/sample_code/todo_app)
 
