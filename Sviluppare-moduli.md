@@ -35,3 +35,13 @@ Essa abilita le seguenti funzionalità:
 
 * reload automatico del codice Python senza necessità di riavvio
 * lettura della definizione delle view direttamente dai file XML
+
+# Model layer
+
+I model descrivono dei business object come product, sale order, o partner(customer, supplier, ...). 
+Si implementano per mezzo di una classe Python derivata da una classe Odoo template. L'ORM a sua volta li traduce in database object e se ne prende cura durante l'installazione e aggiornamento dei moduli.
+
+```
+from odoo import models, fields
+class TodoTask(models.Model):
+```
