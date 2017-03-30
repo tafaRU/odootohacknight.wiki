@@ -91,3 +91,23 @@ from odoo import api
 ```
 
 Poiché i metodi possono essere chiamati tramite XML-RPC è opportuno che non ritornino mai `None` ma `True`.
+
+# Sicurezza
+
+Provando a caricare il modulo nel log del server viene mostrato:
+
+```
+2017-03-30 12:34:35,268 17953 WARNING odoo-test odoo.modules.loading:
+The model todo.task has no access rules, consider adding one.
+E.g. access_todo_task,access_todo_task,model_todo_task,,1,0,0,0
+```
+Significa che il nuovo model può essere usato solo dall'utente `admin` per cui vengono ignorate le data access rules. Per eliminare il WARNING aggiungiamo a `data` il file `security/ir.model.access.csv` e riaggiorniamo il modulo.
+
+Le regole di sicurezza possono essere definite anche a livello di riga grazie alle record rules.  
+Ad esempio per fare in modo che i task creati da noi non siano visibili ad altri utenti: aggiungiamo a `data` il file 'security/todo_access_rules.xml`.
+
+# Migliorare visibilità
+Per migliorare la visibilità del modulo si possono apportare due semplici modifiche:
+
+* aggiungere un'icona in `static/description`, es: [OCA icon](https://raw.githubusercontent.com/OCA/maintainer-tools/master/template/module/static/description/icon.png)
+* usare un file `README.rst` al posto di `description`, es: [OCA README](https://raw.githubusercontent.com/OCA/maintainer-tools/master/template/module/README.rst)
