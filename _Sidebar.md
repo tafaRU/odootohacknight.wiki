@@ -36,3 +36,5 @@
     * [[File manifest|Sviluppare-moduli#file-manifest]]
   * [[Aggiornare un modulo|Sviluppare-moduli#aggiornare-un-modulo]]
   * [[Model layer|Sviluppare-moduli#model-layer]]
+  * [[View layer|Sviluppare-moduli#view-layer]]
+  * [[Control layer|Sviluppare-moduli#control-layer]]
