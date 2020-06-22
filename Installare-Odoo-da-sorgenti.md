@@ -43,7 +43,7 @@ Scaricare il deb con `wget` e installarlo con `sudo dpkg -i`.
 
 ## C libraries
 ```
-sudo apt-get install gcc python2.7-dev libxml2-dev libxslt1-dev libevent-dev libsasl2-dev libldap2-dev libpq-dev libpng12-dev libjpeg-dev
+sudo apt-get install python-pip python2.7-dev libxml2-dev libxslt1-dev libevent-dev libsasl2-dev libldap2-dev libpq-dev libpng12-dev libjpeg-dev
 ```
 
 ## Python libraries
